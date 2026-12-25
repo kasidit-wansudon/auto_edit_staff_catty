@@ -3,11 +3,11 @@ Library    SeleniumLibrary  #  ใช้ SeleniumLibrary เพื่อคว�
 
 *** Variables ***
 # กำหนดค่าตัวแปรสำหรับทดสอบ
-${KEYWORD}   OPP2819  #  คีย์เวิร์ดที่ใช้ค้นหา
+${KEYWORD}   %{STAFF_KEYWORD}  #  คีย์เวิร์ดที่ใช้ค้นหา
 ${AREA}      BOG-3A   #  โซนที่ต้องการเลือก
 ${POSITION}  HUNTER   #  ตำแหน่งที่ต้องการเลือก
-${USERNAME}  99901    #  ชื่อผู้ใช้
-${PASSWORD}  bambam   #  รหัสผ่าน
+${USERNAME}  %{STAFF_USERNAME}    #  ชื่อผู้ใช้
+${PASSWORD}  %{STAFF_PASSWORD}   #  รหัสผ่าน
 
 # เวลาหน่วง (Sleep) ที่ใช้ทั่วทั้งเทส
 ${SLEEP_TIME}   3s  #  ตั้งค่า Sleep เป็นตัวแปรเดียว (แก้ไขตรงนี้เพื่อปรับทุกที่)
